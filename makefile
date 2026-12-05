@@ -3,8 +3,6 @@ CFLAGS = -Wall -Wextra
 
 .PHONY: all clean
 
-.INTERMEDIATE: main.o stack.o
-
 all: main
 
 main: main.o stack.o
