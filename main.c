@@ -116,7 +116,26 @@ int main() {
     int expected7[] = {10};
     unit_test(array7, expected7, 1);
 
-    printf("End of the program\n");
+    printf("----------------------------------------------------------------------------\n");
+    printf("Manual test\n\n");
+    printf("Insert the size of the array you want to order in one line and insert\n");
+    printf("the elements of the array in the other line separated by spaces:\n");
+
+    int size;
+    scanf("%d", &size);
+
+    int array8[size];
+
+    for (int i = 0; i < size; i++) {
+        scanf("%d", &array8[i]);
+    }
+
+    iterative_quick_sort(array8, size);
+
+    printf("\nResult\n");
+    print_array(array8, size);
+
+    printf("\n\nEnd of the program\n");
 
     return 0;
 }
